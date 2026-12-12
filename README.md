@@ -6,7 +6,7 @@
       <h2>About Me</h2>
       <p>I build AI and software products across agent development, web engineering, and product operations. My work spans AI tutoring, support workflows, growth experiments, and geospatial projects involving spatial analysis, web maps, and 3D reconstruction.</p>
       <p>I'm interested in how teams can ground AI outputs in evidence, keep people in control of important decisions, and use metrics to improve the product.</p>
-      <p><a href="#award-winning-project">Award-winning project</a> · <a href="#experimental-projects">Experimental projects</a> · <a href="#tech-stack">Tech stack</a></p>
+      <p><a href="#award-winning-project">Award-winning project</a> · <a href="#research-project">Research</a> · <a href="#experimental-projects">Experiments</a> · <a href="#tech-stack">Tech stack</a></p>
     </td>
     <td width="35%" align="center" valign="middle">
       <img src="assets/portrait.png" width="230" alt="Adam standing in front of a mountain range" />
@@ -21,6 +21,14 @@
 **Team contributor.** A multimodal AI tutor that guides students through math problems. It combines agent collaboration, image-based question recognition, and interactive explanations.
 
 [Source code](https://github.com/Xx329/EsiClaw) · [Live demo](https://esi-claw.vercel.app/)
+
+## Research Project
+
+### LibraryAtlas HK · Geospatial AI
+
+**In Progress · Final-year research project.** A map-grounded assistant for studying public library access in Hong Kong. The prototype combines walking-network analysis, district statistics, and library attendance, and links spatial answers to their source data. The research evaluates whether explicit map selection helps resolve ambiguous locations and makes answers easier to verify.
+
+[Source code and research notes](https://github.com/AAAdam-983/library-atlas-hk)
 
 ## Experimental Projects
 
