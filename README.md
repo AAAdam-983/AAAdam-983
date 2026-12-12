@@ -4,7 +4,7 @@
       <h1>Hi, I'm Adam.</h1>
       <p><strong>AI agents · Full-stack software · Product design</strong></p>
       <h2>About Me</h2>
-      <p>I build AI products across agent development, software engineering, and product operations. My projects span AI tutoring, support workflows, and growth experimentation.</p>
+      <p>I build AI and software products across agent development, web engineering, and product operations. My work spans AI tutoring, support workflows, growth experiments, and geospatial projects involving spatial analysis, web maps, and 3D reconstruction.</p>
       <p>I'm interested in how teams can ground AI outputs in evidence, keep people in control of important decisions, and use metrics to improve the product.</p>
       <p><a href="#award-winning-project">Award-winning project</a> · <a href="#experimental-projects">Experimental projects</a> · <a href="#tech-stack">Tech stack</a></p>
     </td>
@@ -56,6 +56,8 @@ An A/B experiment review tool that replays event logs, checks assignment integri
 ![Agentic RAG](https://img.shields.io/badge/Agentic%20RAG-2E774D?style=for-the-badge)
 ![Structured Outputs](https://img.shields.io/badge/Structured%20Outputs-177A8B?style=for-the-badge)
 ![OCR](https://img.shields.io/badge/OCR-785698?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-A4402B?style=for-the-badge&logo=pytorch&logoColor=white)
+![Confidence-Weighted Arbitration](https://img.shields.io/badge/Confidence--Weighted%20Arbitration-6056A0?style=for-the-badge)
 
 ### Frontend
 
@@ -75,7 +77,7 @@ An A/B experiment review tool that replays event logs, checks assignment integri
 ![SQLite](https://img.shields.io/badge/SQLite-16668B?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-285D77?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Software engineering and product
+### Software architecture, engineering, and product
 
 ![Git](https://img.shields.io/badge/Git-B7472E?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-32394D?style=for-the-badge&logo=githubpages&logoColor=white)
@@ -83,3 +85,39 @@ An A/B experiment review tool that replays event logs, checks assignment integri
 ![Agent Evaluation](https://img.shields.io/badge/Agent%20Evaluation-695397?style=for-the-badge)
 ![Product Design](https://img.shields.io/badge/Product%20Design-903C82?style=for-the-badge)
 ![A/B Testing](https://img.shields.io/badge/A%2FB%20Testing-AC4C36?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API%20Integration-3D5CA2?style=for-the-badge)
+![Human-in-the-Loop Review](https://img.shields.io/badge/Human--in--the--Loop%20Review-26705C?style=for-the-badge)
+![Event Replay](https://img.shields.io/badge/Event%20Replay-65528E?style=for-the-badge)
+
+### Spatial analysis
+
+![ArcGIS Pro](https://img.shields.io/badge/ArcGIS%20Pro-15607E?style=for-the-badge)
+![QGIS](https://img.shields.io/badge/QGIS-467338?style=for-the-badge&logo=qgis&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-1F786D?style=for-the-badge)
+![Network Analysis](https://img.shields.io/badge/Network%20Analysis-624891?style=for-the-badge)
+
+### Web GIS and spatial databases
+
+![CesiumJS](https://img.shields.io/badge/CesiumJS-346B8A?style=for-the-badge)
+![ArcGIS Maps SDK for JavaScript](https://img.shields.io/badge/ArcGIS%20Maps%20SDK%20for%20JavaScript-255C9C?style=for-the-badge)
+![Leaflet](https://img.shields.io/badge/Leaflet-39744A?style=for-the-badge&logo=leaflet&logoColor=white)
+![Google Maps APIs](https://img.shields.io/badge/Google%20Maps%20APIs-8E521D?style=for-the-badge&logo=googlemaps&logoColor=white)
+![GeoServer](https://img.shields.io/badge/GeoServer-457689?style=for-the-badge)
+![PostgreSQL / PostGIS](https://img.shields.io/badge/PostgreSQL%20%2F%20PostGIS-325B8A?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Remote sensing and 3D reconstruction
+
+![ENVI](https://img.shields.io/badge/ENVI-5C557E?style=for-the-badge)
+![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-1F6860?style=for-the-badge)
+![GDAL](https://img.shields.io/badge/GDAL-316854?style=for-the-badge)
+![Rasterio](https://img.shields.io/badge/Rasterio-755A90?style=for-the-badge)
+![DJI Terra](https://img.shields.io/badge/DJI%20Terra-4D6382?style=for-the-badge)
+![Photogrammetry](https://img.shields.io/badge/Photogrammetry-8B493C?style=for-the-badge)
+![Satellite Image Classification](https://img.shields.io/badge/Satellite%20Image%20Classification-48578D?style=for-the-badge)
+
+### CAD and BIM
+
+![Revit](https://img.shields.io/badge/Revit-235D8E?style=for-the-badge)
+![Civil 3D](https://img.shields.io/badge/Civil%203D-516691?style=for-the-badge)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-A73D43?style=for-the-badge)
+![Bentley MicroStation](https://img.shields.io/badge/Bentley%20MicroStation-577137?style=for-the-badge)
