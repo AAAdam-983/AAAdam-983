@@ -22,6 +22,12 @@
 
 [Source code](https://github.com/Xx329/EsiClaw) · [Live demo](https://esi-claw.vercel.app/)
 
+> **Companion study · [Hint Audit](https://github.com/AAAdam-983/hint-audit)**
+>
+> Which tutoring conversations deserve a closer look? Across 595 MathDial conversations with simulated students, a model found 27 teacher-reported disclosures in 50 reviews. A simple rule did better under a 100,000-character reading budget. This independent study uses no EsiClaw user data.
+>
+> [Try the budget comparison](https://aaadam-983.github.io/hint-audit/) · [Review 10 conversations blind](https://aaadam-983.github.io/hint-audit/#blind)
+
 ## Research Project
 
 ### LibraryAtlas HK · Geospatial AI
