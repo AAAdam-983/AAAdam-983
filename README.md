@@ -4,9 +4,9 @@
       <h1>Hi, I'm Adam.</h1>
       <p><strong>AI agents · Full-stack software · Product design</strong></p>
       <h2>About Me</h2>
-      <p>I build AI and software products across agent development, web engineering, and product operations. My work spans AI tutoring, support workflows, growth experiments, and geospatial projects involving spatial analysis, web maps, and 3D reconstruction.</p>
-      <p>I'm interested in how teams can ground AI outputs in evidence, keep people in control of important decisions, and use metrics to improve the product.</p>
-      <p><a href="#award-winning-project">Award-winning project</a> · <a href="#research-project">Research</a> · <a href="#experimental-projects">Experiments</a> · <a href="#tech-stack">Tech stack</a></p>
+      <p>I work on AI tutoring, product operations and geospatial research. I like turning a specific question into a working prototype and testing it against examples that could prove me wrong.</p>
+      <p>Two questions behind my recent work are why a searchable document can lose an entire page, and when a single email campaign can beat six targeting rules.</p>
+      <p><a href="#award-winning-project">AI tutoring</a> · <a href="#research-project">Research</a> · <a href="#product-and-operations">Product &amp; operations</a> · <a href="#tech-stack">Tech stack</a></p>
     </td>
     <td width="35%" align="center" valign="middle">
       <img src="assets/portrait.png" width="230" alt="Adam standing in front of a mountain range" />
@@ -36,19 +36,19 @@
 
 [Source code and research notes](https://github.com/AAAdam-983/library-atlas-hk)
 
-## Experimental Projects
+## Product and Operations
 
-### Support Relay · AI Support Operations
+### Support Relay · Why can't the knowledge base find this page?
 
-A support workbench with policy-grounded agent handoffs, SLA triage, and versioned human approvals backed by a SQLite audit ledger.
+A study of 118 public Cherry Studio issues led to a browser tool for finding PDF pages that look readable but have no searchable text. Run OCR on a single page, check the transcription and repeat the same search. A small benchmark shows which Chinese keywords still go missing.
 
-[Source code](https://github.com/AAAdam-983/support-relay) · [Interactive demo](https://aaadam-983.github.io/support-relay/)
+[Try the PDF check](https://aaadam-983.github.io/support-relay/) · [Inspect OCR failures](https://aaadam-983.github.io/support-relay/#bench) · [Source code](https://github.com/AAAdam-983/support-relay)
 
-### Growth Review · Experiment Decision Workbench
+### Growth Review · Is email personalization worth it?
 
-An A/B experiment review tool that replays event logs, checks assignment integrity, and turns activation and support metrics into a rollout decision.
+Choose a campaign for six customer groups using half of Hillstrom's 64,000-customer randomized experiment. Then test the plan on the other half. Under the default cost assumptions, the estimated advantage of targeting reversed on holdout, and the interval included zero.
 
-[Source code](https://github.com/AAAdam-983/growth-review) · [Interactive demo](https://aaadam-983.github.io/growth-review/)
+[Test a campaign](https://aaadam-983.github.io/growth-review/) · [Analysis and code](https://github.com/AAAdam-983/growth-review) · [A/B event replay](https://aaadam-983.github.io/growth-review/sandbox.html)
 
 ## Tech Stack
 
